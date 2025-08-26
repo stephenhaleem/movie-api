@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Random Quote Generator</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 30px;
+        text-align: center;
+        background-color: #f0f0f0;
+      }
+
+      #quoteBox {
+        background: #fff;
+        border-radius: 10px;
+        padding: 20px;
+        max-width: 500px;
+        margin: 0 auto;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      }
+
+      #quoteText {
+        font-size: 1.5em;
+        margin-bottom: 15px;
+      }
+
+      #quoteAuthor {
+        color: #777;
+        font-style: italic;
+      }
+
+      button {
+        margin-top: 20px;
+        padding: 10px 20px;
+        font-size: 1em;
+        cursor: pointer;
+        background-color: #4caf50;
+        color: white;
+        border: none;
+        border-radius: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Random Quote Generator</h1>
+    <div id="quoteBox">
+      <p id="quoteText">Click the button to load a quote</p>
+      <p id="quoteAuthor"></p>
+    </div>
+    <button onclick="getQuote()">Get Quote</button>
+
+    <script src="quote.js"></script>
+  </body>
+</html>

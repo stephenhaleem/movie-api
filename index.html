@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="movie.css" />
+  </head>
+  <body>
+    <div class="section">
+      <div class="blur-overlay"></div>
+      <div class="container">
+        <div class="heading">
+          <h2>movie details IMDB</h2>
+        </div>
+        <div class="body">
+          <input type="text" id="movieInput" placeholder="enter movie title" />
+          <button onclick="getMovie()">Search</button>
+        </div>
+        <div id="movieBox" style="display: none">
+          <h2 id="movieName"></h2>
+          <div id="movieDetails">
+            <img id="moviePix" alt="movie image" />
+            <p id="moveDescription"></p>
+            <p id="releaseDate"></p>
+            <p id="genre"></p>
+            <p id="actors"></p>
+            <p id="runTime"></p>
+            <p id="imdbRating"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
